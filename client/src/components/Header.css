@@ -1,0 +1,74 @@
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 5%;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+/* LOGO */
+.header-logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #15803d;
+  text-decoration: none;
+}
+
+/* NAVIGATION */
+.header-nav {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  flex-wrap: wrap;
+}
+
+.header-nav a {
+  text-decoration: none;
+  color: #334155;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.header-nav a:hover {
+  color: #16a34a;
+}
+
+/* WELCOME TEXT */
+.header-nav span {
+  color: #475569;
+  font-weight: 500;
+}
+
+/* LOGOUT BUTTON */
+.header-nav button {
+  background-color: #dc2626;
+  color: white;
+  border: none;
+  padding: 9px 16px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.header-nav button:hover {
+  background-color: #b91c1c;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 600px) {
+  .header {
+    flex-direction: column;
+    padding: 15px;
+  }
+
+  .header-nav {
+    justify-content: center;
+    gap: 14px;
+  }
+}

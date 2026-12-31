@@ -1,14 +1,22 @@
-// src/index.js
-import React from 'react';
-import ReactDOM from 'react-dom/client';
-import './index.css';
-import App from './App';
 
+import React from "react";
+import ReactDOM from "react-dom/client";
+import "./index.css";
+import App from "./App";
 
-const root =
-    ReactDOM.createRoot(document.getElementById('root'));
+import { AuthProvider } from "./context/authContext";
+import { CartProvider } from "./context/cartContext";
+
+const root = ReactDOM.createRoot(
+  document.getElementById("root")
+);
+
 root.render(
-    <React.StrictMode>
+  <React.StrictMode>
+    <AuthProvider>
+      <CartProvider>
         <App />
-    </React.StrictMode>
+      </CartProvider>
+    </AuthProvider>
+  </React.StrictMode>
 );

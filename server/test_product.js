@@ -6,18 +6,6 @@ import Product from "./models/productmodel.js";
 dotenv.config();
 
 // ========================================
-// GROUP 1: AUDIO PRODUCT NAMES
-// ========================================
-
-const products_name_list = [
-  "Wireless Noise-Canceling Headphones",
-  "Pro Studio Wireless Earbuds",
-  "Blaster Waterproof Bluetooth Speaker",
-  "Premium RGB Soundbar System",
-  "Over-Ear Wired Studio Monitor"
-];
-
-// ========================================
 // IMAGE PATH FUNCTION
 // ========================================
 
@@ -35,53 +23,53 @@ const products = [
 
   {
     id: 1,
-    name: products_name_list[0],
-    price: 29.99,
+    name: "Wireless Noise-Canceling Headphones",
+    price: 2499.00,
     brand: "SonicWave",
     category: "audio",
-    color: "Matte Black",
+    color: "Beige",
     warranty: "1 Year",
-    image: find_image_path(products_name_list[0])
+    image: find_image_path("Wireless Noise-Canceling Headphones")
   },
   {
     id: 2,
-    name: products_name_list[1],
-    price: 19.99,
+    name: "Pro Studio Wireless Earbuds",
+    price: 1999.00,
     brand: "SonicWave",
     category: "audio",
     color: "Pearl White",
     warranty: "1 Year",
-    image: find_image_path(products_name_list[1])
+    image: find_image_path("Pro Studio Wireless Earbuds")
   },
   {
     id: 3,
-    name: products_name_list[2],
-    price: 45.00,
+    name: "Blaster Waterproof Bluetooth Speaker",
+    price: 3499.00,
     brand: "SonicWave",
     category: "audio",
-    color: "Neon Red",
+    color: "Black with Red Accents",
     warranty: "1 Year",
-    image: find_image_path(products_name_list[2])
+    image: find_image_path("Blaster Waterproof Bluetooth Speaker")
   },
   {
     id: 4,
-    name: products_name_list[3],
-    price: 129.99,
+    name: "Premium RGB Soundbar System",
+    price: 8999.00,
     brand: "SonicWave",
     category: "audio",
     color: "Charcoal Grey",
-    warranty: "2 Years",
-    image: find_image_path(products_name_list[3])
+    warranty: "1 Year",
+    image: find_image_path("Premium RGB Soundbar System")
   },
   {
     id: 5,
-    name: products_name_list[4],
-    price: 59.99,
+    name: "Over-Ear Wired Studio Monitor",
+    price: 4999.00,
     brand: "AudioMax",
     category: "audio",
     color: "Classic Black",
     warranty: "1 Year",
-    image: find_image_path(products_name_list[4])
+    image: find_image_path("Over-Ear Wired Studio Monitor")
   },
 
   // GROUP 2: TECH WEARABLES
@@ -89,17 +77,17 @@ const products = [
   {
     id: 6,
     name: "Minimalist Smart Watch Series 5",
-    price: 49.99,
+    price: 4999.00,
     brand: "Chronos",
     category: "wearables",
-    color: "Silver Smoke",
-    warranty: "2 Years",
+    color: "Black",
+    warranty: "1 Year",
     image: find_image_path("Minimalist Smart Watch Series 5")
   },
   {
     id: 7,
     name: "Active Fitness Tracker Band",
-    price: 24.99,
+    price: 1999.00,
     brand: "Chronos",
     category: "wearables",
     color: "Charcoal Black",
@@ -109,30 +97,30 @@ const products = [
   {
     id: 8,
     name: "Classic Hybrid Luxury Watch",
-    price: 79.99,
+    price: 7999.00,
     brand: "Chronos",
     category: "wearables",
-    color: "Navy Suede",
-    warranty: "2 Years",
+    color: "Navy Blue",
+    warranty: "1 Year",
     image: find_image_path("Classic Hybrid Luxury Watch")
   },
   {
     id: 9,
     name: "Titanium Sports Rugged Smartwatch",
-    price: 149.99,
+    price: 12999.00,
     brand: "ApexWear",
     category: "wearables",
-    color: "Safety Orange",
-    warranty: "2 Years",
+    color: "Blue",
+    warranty: "1 Year",
     image: find_image_path("Titanium Sports Rugged Smartwatch")
   },
   {
     id: 10,
     name: "Smart Ring Health Monitor",
-    price: 199.99,
+    price: 9999.00,
     brand: "ApexWear",
     category: "wearables",
-    color: "Glossy Gold",
+    color: "Black",
     warranty: "1 Year",
     image: find_image_path("Smart Ring Health Monitor")
   },
@@ -142,51 +130,51 @@ const products = [
   {
     id: 11,
     name: "RGB Mechanical Gaming Keyboard",
-    price: 89.99,
+    price: 5499.00,
     brand: "ClickyTech",
     category: "peripherals",
-    color: "Stealth Black",
+    color: "Black with RGB Lighting",
     warranty: "1 Year",
     image: find_image_path("RGB Mechanical Gaming Keyboard")
   },
   {
     id: 12,
     name: "Ergonomic Wireless Gaming Mouse",
-    price: 39.99,
+    price: 2499.00,
     brand: "ClickyTech",
     category: "peripherals",
-    color: "Neon Blue",
+    color: "Matte Black",
     warranty: "1 Year",
     image: find_image_path("Ergonomic Wireless Gaming Mouse")
   },
   {
     id: 13,
     name: "Pro Gaming XL Extended Desk Mat",
-    price: 15.50,
+    price: 799.00,
     brand: "ClickyTech",
     category: "peripherals",
-    color: "Matrix Gray",
+    color: "Black and Grey",
     warranty: "6 Months",
     image: find_image_path("Pro Gaming XL Extended Desk Mat")
   },
   {
     id: 14,
     name: "4K Ultra-HD Webcam with Ring Light",
-    price: 69.99,
+    price: 3999.00,
     brand: "StreamGear",
     category: "peripherals",
-    color: "Dark Metal",
+    color: "Black",
     warranty: "1 Year",
     image: find_image_path("4K Ultra-HD Webcam with Ring Light")
   },
   {
     id: 15,
     name: "USB Condenser Podcast Microphone",
-    price: 74.99,
+    price: 4499.00,
     brand: "StreamGear",
     category: "peripherals",
-    color: "Vader Black",
-    warranty: "2 Years",
+    color: "Matte Black",
+    warranty: "1 Year",
     image: find_image_path("USB Condenser Podcast Microphone")
   },
 
@@ -195,37 +183,37 @@ const products = [
   {
     id: 16,
     name: "Water-Resistant Canvas Backpack",
-    price: 34.99,
+    price: 1499.00,
     brand: "TrailBlazer",
     category: "gear",
-    color: "Olive Green",
+    color: "Light Pink",
     warranty: "1 Year",
     image: find_image_path("Water-Resistant Canvas Backpack")
   },
   {
     id: 17,
     name: "Premium Polarized Sunglasses",
-    price: 19.99,
+    price: 1299.00,
     brand: "LuxeShade",
     category: "gear",
-    color: "Gold Mirror",
+    color: "Black with Gold Mirror Lenses",
     warranty: "6 Months",
     image: find_image_path("Premium Polarized Sunglasses")
   },
   {
     id: 18,
     name: "Classic Minimalist Leather Wallet",
-    price: 24.50,
+    price: 999.00,
     brand: "Hide & Stitch",
     category: "gear",
     color: "Tan Brown",
-    warranty: "1 Year",
+    warranty: "6 Months",
     image: find_image_path("Classic Minimalist Leather Wallet")
   },
   {
     id: 19,
     name: "Hard-Shell Spinner Suitcase",
-    price: 110.00,
+    price: 5499.00,
     brand: "TrailBlazer",
     category: "gear",
     color: "Crimson Red",
@@ -234,51 +222,51 @@ const products = [
   },
   {
     id: 20,
-    name: "Tactical Multi-tool Pocket Knife",
-    price: 22.99,
+    name: "Compact Stainless-Steel Travel Multi-tool",
+    price: 1999.00,
     brand: "TrailBlazer",
     category: "gear",
-    color: "Gunmetal Gray",
-    warranty: "Lifetime",
-    image: find_image_path("Tactical Multi-tool Pocket Knife")
+    color: "Stainless Steel",
+    warranty: "1 Year",
+    image: find_image_path("Compact Stainless-Steel Travel Multi-tool")
   },
 
   // GROUP 5: MOBILES AND TABLETS
 
   {
     id: 21,
-    name: "ZetaPhone Pro Max 5G",
-    price: 799.99,
-    brand: "ZetaTech",
+    name: "iPhone 15 Pro Max 256GB 5G",
+    price: 159900.00,
+    brand: "Apple",
     category: "mobiles",
-    color: "Titanium Blue",
+    color: "Natural Titanium",
     warranty: "1 Year",
-    image: find_image_path("ZetaPhone Pro Max 5G")
+    image: find_image_path("iPhone 15 Pro Max 256GB 5G")
   },
   {
     id: 22,
     name: "ZetaPad Lite 10-inch Tablet",
-    price: 249.99,
+    price: 14999.00,
     brand: "ZetaTech",
     category: "mobiles",
-    color: "Space Gray",
+    color: "Space Grey",
     warranty: "1 Year",
     image: find_image_path("ZetaPad Lite 10-inch Tablet")
   },
   {
     id: 23,
     name: "MagSafe Fast Charging Power Bank",
-    price: 29.99,
+    price: 2999.00,
     brand: "VoltCharge",
     category: "mobiles",
-    color: "Matte White",
+    color: "Matte Black",
     warranty: "6 Months",
     image: find_image_path("MagSafe Fast Charging Power Bank")
   },
   {
     id: 24,
     name: "Universal Desktop Phone Stand",
-    price: 12.99,
+    price: 399.00,
     brand: "VoltCharge",
     category: "mobiles",
     color: "Midnight Black",
@@ -288,10 +276,10 @@ const products = [
   {
     id: 25,
     name: "Premium Leather Phone Case",
-    price: 19.99,
+    price: 999.00,
     brand: "Hide & Stitch",
     category: "mobiles",
-    color: "Forest Green",
+    color: "Tan Brown",
     warranty: "6 Months",
     image: find_image_path("Premium Leather Phone Case")
   },
@@ -301,37 +289,37 @@ const products = [
   {
     id: 26,
     name: "Retro Countertop Air Fryer XL",
-    price: 89.99,
+    price: 6999.00,
     brand: "ChefKits",
     category: "appliances",
     color: "Cream White",
-    warranty: "2 Years",
+    warranty: "1 Year",
     image: find_image_path("Retro Countertop Air Fryer XL")
   },
   {
     id: 27,
     name: "Programmable Drip Coffee Maker",
-    price: 49.99,
+    price: 3499.00,
     brand: "BrewMaster",
     category: "appliances",
-    color: "Brushed Steel",
+    color: "Black",
     warranty: "1 Year",
     image: find_image_path("Programmable Drip Coffee Maker")
   },
   {
     id: 28,
     name: "Smart LED Air Purifier",
-    price: 119.99,
+    price: 8999.00,
     brand: "PureAir",
     category: "appliances",
     color: "Arctic White",
-    warranty: "2 Years",
+    warranty: "1 Year",
     image: find_image_path("Smart LED Air Purifier")
   },
   {
     id: 29,
     name: "Electric Gooseneck Tea Kettle",
-    price: 39.99,
+    price: 2499.00,
     brand: "BrewMaster",
     category: "appliances",
     color: "Matte Black",
@@ -341,10 +329,10 @@ const products = [
   {
     id: 30,
     name: "High-Speed Nutrient Blender",
-    price: 65.00,
+    price: 3999.00,
     brand: "ChefKits",
     category: "appliances",
-    color: "Silver Slate",
+    color: "Silver",
     warranty: "1 Year",
     image: find_image_path("High-Speed Nutrient Blender")
   },
@@ -354,50 +342,50 @@ const products = [
   {
     id: 31,
     name: "Vintage Floral Summer Dress",
-    price: 39.99,
+    price: 1999.00,
     brand: "ZaraVibe",
     category: "dress",
-    color: "Blush Rose",
+    color: "Yellow",
     warranty: "None",
     image: find_image_path("Vintage Floral Summer Dress")
   },
   {
     id: 32,
     name: "Elegant Satin Evening Gown",
-    price: 85.50,
+    price: 4999.00,
     brand: "LuxeWear",
     category: "dress",
-    color: "Emerald Green",
+    color: "White",
     warranty: "None",
     image: find_image_path("Elegant Satin Evening Gown")
   },
   {
     id: 33,
     name: "Casual Denim Shirt Dress",
-    price: 29.99,
+    price: 1499.00,
     brand: "ZaraVibe",
     category: "dress",
-    color: "Indigo Wash",
+    color: "Indigo Blue",
     warranty: "None",
     image: find_image_path("Casual Denim Shirt Dress")
   },
   {
     id: 34,
     name: "Classic Pleated A-Line Dress",
-    price: 45.00,
+    price: 2299.00,
     brand: "LuxeWear",
     category: "dress",
-    color: "Midnight Navy",
+    color: "Dark Brown",
     warranty: "None",
     image: find_image_path("Classic Pleated A-Line Dress")
   },
   {
     id: 35,
     name: "Boho Linen Maxi Dress",
-    price: 42.00,
+    price: 2799.00,
     brand: "TrailBlazer",
     category: "dress",
-    color: "Oatmeal Beige",
+    color: "Sage Green",
     warranty: "None",
     image: find_image_path("Boho Linen Maxi Dress")
   },
@@ -407,51 +395,51 @@ const products = [
   {
     id: 36,
     name: "14K Gold Plated Chain Necklace",
-    price: 55.00,
+    price: 1299.00,
     brand: "AuraGlow",
     category: "jewellery",
-    color: "Polished Gold",
+    color: "Gold",
     warranty: "6 Months",
     image: find_image_path("14K Gold Plated Chain Necklace")
   },
   {
     id: 37,
     name: "Minimalist Silver Stacking Rings",
-    price: 25.00,
+    price: 799.00,
     brand: "AuraGlow",
     category: "jewellery",
-    color: "Sterling Silver",
-    warranty: "None",
+    color: "Silver",
+    warranty: "6 Months",
     image: find_image_path("Minimalist Silver Stacking Rings")
   },
   {
     id: 38,
-    name: "Classic Diamond Stud Earrings",
-    price: 149.99,
+    name: "Classic Cubic Zirconia Stud Earrings",
+    price: 899.00,
     brand: "VividGem",
     category: "jewellery",
-    color: "Crystal Clear",
-    warranty: "2 Years",
-    image: find_image_path("Classic Diamond Stud Earrings")
+    color: "Silver",
+    warranty: "6 Months",
+    image: find_image_path("Classic Cubic Zirconia Stud Earrings")
   },
   {
     id: 39,
     name: "Natural Freshwater Pearl Bracelet",
-    price: 48.00,
+    price: 1499.00,
     brand: "VividGem",
     category: "jewellery",
-    color: "Ivory White",
-    warranty: "1 Year",
+    color: "Gold,Light Brown",
+    warranty: "6 Months",
     image: find_image_path("Natural Freshwater Pearl Bracelet")
   },
   {
     id: 40,
     name: "Boho Layered Turquoise Anklet",
-    price: 18.50,
+    price: 499.00,
     brand: "AuraGlow",
     category: "jewellery",
-    color: "Sky Blue",
-    warranty: "None",
+    color: "Turquoise Blue",
+    warranty: "6 Months",
     image: find_image_path("Boho Layered Turquoise Anklet")
   }
 
@@ -463,7 +451,6 @@ const products = [
 
 const seedProducts = async () => {
   try {
-
     if (!process.env.MONGO_URI) {
       throw new Error("MONGO_URI is missing from .env file");
     }
@@ -483,25 +470,26 @@ const seedProducts = async () => {
       image: product.image
     }));
 
-    const savedProducts = await Product.insertMany(
-      formattedProducts
-    );
+    const operations = formattedProducts.map((product) => ({
+      updateOne: {
+        filter: { productId: product.productId },
+        update: { $set: product },
+        upsert: true
+      }
+    }));
 
-    console.log(
-      `${savedProducts.length} products inserted successfully`
-    );
+    const result = await Product.bulkWrite(operations);
+
+    console.log(`${result.upsertedCount} products inserted`);
+    console.log(`${result.modifiedCount} products updated`);
 
   } catch (error) {
-
-    console.error("Error inserting products:", error);
-
+    console.error("Error seeding products:", error);
   } finally {
-
     if (mongoose.connection.readyState !== 0) {
       await mongoose.disconnect();
       console.log("MongoDB disconnected");
     }
-
   }
 };
 

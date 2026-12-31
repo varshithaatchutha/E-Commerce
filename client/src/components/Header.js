@@ -1,31 +1,43 @@
-// src/components/Header.js
-import React from 'react';
 
-function Header({ cartCount }) {
+import React, { useContext } from "react";
+import { Link, useNavigate } from "react-router-dom";
+import { CartContext } from "../context/cartContext";
+import { AuthContext } from "../context/authContext";
+import "./Header.css";
+
+function Header() {
+  const { totalItems } = useContext(CartContext);
+  const { user, logout } = useContext(AuthContext);
+  const navigate = useNavigate();
+
+  const handleLogout = () => {
+    logout();
+    navigate("/login");
+  };
+
   return (
-    <header style={{
-      display: 'flex', 
-      justifyContent: 'space-between', 
-      alignItems: 'center', 
-      padding: '10px 40px', 
-      backgroundColor: '#f8f9fa',
-      borderBottom: '1px solid #e2e8f0'
-    }}>
-      <div style={{ fontWeight: 'bold', fontSize: '1.2rem', color: '#28a745' }}>
-        🛍️ E-Commerce Store
-      </div>
-      <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-        <span>🛒 Cart:</span>
-        <span style={{
-          backgroundColor: '#28a745',
-          color: 'white',
-          borderRadius: '50%',
-          padding: '4px 10px',
-          fontWeight: 'bold'
-        }}>
-          {cartCount}
-        </span>
-      </div>
+    <header className="header">
+      <Link to="/" className="header-logo">
+        E-Commerce Store
+      </Link>
+
+      <nav className="header-nav">
+        <Link to="/">Home</Link>
+        <Link to="/products">Products</Link>
+        <Link to="/cart">Cart ({totalItems})</Link>
+
+        {user ? (
+          <>
+            <Link to="/my-orders">My Orders</Link>
+            <button onClick={handleLogout}>Logout</button>
+          </>
+        ) : (
+          <>
+            <Link to="/login">Login</Link>
+            <Link to="/register">Register</Link>
+          </>
+        )}
+      </nav>
     </header>
   );
 }
